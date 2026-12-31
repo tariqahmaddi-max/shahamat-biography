@@ -9,3 +9,9 @@ Additions:
 - No AI-connected personality generator was added because this static GitHub Pages build has no supported secure Arena.ai API/backend connection.
 
 The GitHub Pages workflow publishes `styled-site/index.html` as the site root.
+
+Additional sourced profiles added later:
+- `#/p/naim-ul-haq-haqani` — مولوی نعیم‌الحق حقانی
+- `#/p/abdul-samad-farooq` — مولوی عبدالصمد فاروق/اچکزی, including his documented operational link to Zerkoh, Shindand (not an unsupported claim that Shindand was his birthplace)
+
+Their editable source records are retained in `data/*.json`; portraits are local in `assets/img/`.
