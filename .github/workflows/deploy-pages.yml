@@ -27,8 +27,8 @@ jobs:
       - name: Prepare main website
         run: |
           mkdir -p public
-          cp super-model/index.html public/index.html
-          cp -R super-model/assets public/assets
+          cp styled-site/index.html public/index.html
+          cp -R styled-site/assets public/assets
           touch public/.nojekyll
 
       - name: Configure GitHub Pages
